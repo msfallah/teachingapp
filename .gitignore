@@ -4,3 +4,4 @@ chroma_db/
 .venv/
 env/
 .streamlit/secrets.toml.DS_Store
+student_data/
