@@ -1,0 +1,161 @@
+{
+  "module_name": "Modern Vehicle Systems Design",
+  "module_slug": "modern-vehicle-systems-design",
+  "action": "build",
+  "run_started_at": "2026-04-03T16:43:14.936447+00:00",
+  "run_finished_at": "2026-04-03T16:43:48.051711+00:00",
+  "replace_existing": true,
+  "uploaded_files": {
+    "requested": [
+      "Tutorial 2.pdf",
+      "Tutorial 3 - Solutions.pdf",
+      "Additional Reading - Hybrid and Electric Vehicles.pdf",
+      "Additional Reading - Dynamic Modeling and Control of Hybrid Electric Vehicle Powertrain Systems.pdf",
+      "Additional Reading - Energy-Optimal Control of Plug-in Hybrid Electric Vehicles for Real-World Driving Cycles.pdf",
+      "Lecture Notes - Part 4 Fallah - HEV Powertrain Characteristics-Battery Performance Characteristics.pdf",
+      "Lecture 3 Hand-out.pdf",
+      "Lecture Notes - Part 3 Fallah - HEV Powertrain Characteristics-Electric Motors.pdf",
+      "Tutorial 3.pdf",
+      "Lecture 2 Hand-out.pdf",
+      "Lecture Notes - Part 2 Fallah - HEV Powertrain characteristics-Engine.pdf",
+      "Tutorial 2 - Solutions.pdf",
+      "Tutorial 1 - Solutions.pdf",
+      "Lecture 1 Hand-out.pdf",
+      "Lecture 1 - Introduction to HEV Powertrains.pdf",
+      "Tutorial 1.pdf"
+    ],
+    "saved": [
+      "Tutorial 2.pdf",
+      "Tutorial 3 - Solutions.pdf",
+      "Additional Reading - Hybrid and Electric Vehicles.pdf",
+      "Additional Reading - Dynamic Modeling and Control of Hybrid Electric Vehicle Powertrain Systems.pdf",
+      "Additional Reading - Energy-Optimal Control of Plug-in Hybrid Electric Vehicles for Real-World Driving Cycles.pdf",
+      "Lecture Notes - Part 4 Fallah - HEV Powertrain Characteristics-Battery Performance Characteristics.pdf",
+      "Lecture 3 Hand-out.pdf",
+      "Lecture Notes - Part 3 Fallah - HEV Powertrain Characteristics-Electric Motors.pdf",
+      "Tutorial 3.pdf",
+      "Lecture 2 Hand-out.pdf",
+      "Lecture Notes - Part 2 Fallah - HEV Powertrain characteristics-Engine.pdf",
+      "Tutorial 2 - Solutions.pdf",
+      "Tutorial 1 - Solutions.pdf",
+      "Lecture 1 Hand-out.pdf",
+      "Lecture 1 - Introduction to HEV Powertrains.pdf",
+      "Tutorial 1.pdf"
+    ],
+    "skipped": [],
+    "removed": [],
+    "unchanged": [],
+    "requested_for_removal": [],
+    "current_resources": [
+      "Additional Reading - Dynamic Modeling and Control of Hybrid Electric Vehicle Powertrain Systems.pdf",
+      "Additional Reading - Energy-Optimal Control of Plug-in Hybrid Electric Vehicles for Real-World Driving Cycles.pdf",
+      "Additional Reading - Hybrid and Electric Vehicles.pdf",
+      "Lecture 1 - Introduction to HEV Powertrains.pdf",
+      "Lecture 1 Hand-out.pdf",
+      "Lecture 2 Hand-out.pdf",
+      "Lecture 3 Hand-out.pdf",
+      "Lecture Notes - Part 2 Fallah - HEV Powertrain characteristics-Engine.pdf",
+      "Lecture Notes - Part 3 Fallah - HEV Powertrain Characteristics-Electric Motors.pdf",
+      "Lecture Notes - Part 4 Fallah - HEV Powertrain Characteristics-Battery Performance Characteristics.pdf",
+      "Tutorial 1 - Solutions.pdf",
+      "Tutorial 1.pdf",
+      "Tutorial 2 - Solutions.pdf",
+      "Tutorial 2.pdf",
+      "Tutorial 3 - Solutions.pdf",
+      "Tutorial 3.pdf"
+    ]
+  },
+  "last_update": {
+    "added_files": [
+      "Tutorial 2.pdf",
+      "Tutorial 3 - Solutions.pdf",
+      "Additional Reading - Hybrid and Electric Vehicles.pdf",
+      "Additional Reading - Dynamic Modeling and Control of Hybrid Electric Vehicle Powertrain Systems.pdf",
+      "Additional Reading - Energy-Optimal Control of Plug-in Hybrid Electric Vehicles for Real-World Driving Cycles.pdf",
+      "Lecture Notes - Part 4 Fallah - HEV Powertrain Characteristics-Battery Performance Characteristics.pdf",
+      "Lecture 3 Hand-out.pdf",
+      "Lecture Notes - Part 3 Fallah - HEV Powertrain Characteristics-Electric Motors.pdf",
+      "Tutorial 3.pdf",
+      "Lecture 2 Hand-out.pdf",
+      "Lecture Notes - Part 2 Fallah - HEV Powertrain characteristics-Engine.pdf",
+      "Tutorial 2 - Solutions.pdf",
+      "Tutorial 1 - Solutions.pdf",
+      "Lecture 1 Hand-out.pdf",
+      "Lecture 1 - Introduction to HEV Powertrains.pdf",
+      "Tutorial 1.pdf"
+    ],
+    "removed_files": [],
+    "timestamp": "2026-04-03T16:43:14.936872+00:00",
+    "rebuild_triggered": true
+  },
+  "pipeline": {
+    "document_post_processing": {
+      "label": "Prepare teaching materials",
+      "enabled": true,
+      "status": "success",
+      "started_at": "2026-04-03T16:43:14.958452+00:00",
+      "finished_at": "2026-04-03T16:43:18.305833+00:00"
+    },
+    "prompt_generation": {
+      "label": "Create teaching prompts",
+      "enabled": true,
+      "status": "success",
+      "started_at": "2026-04-03T16:43:18.307748+00:00",
+      "finished_at": "2026-04-03T16:43:42.505783+00:00"
+    },
+    "vectorisation": {
+      "label": "Build search database",
+      "enabled": true,
+      "status": "success",
+      "started_at": "2026-04-03T16:43:42.508198+00:00",
+      "finished_at": "2026-04-03T16:43:48.044371+00:00"
+    }
+  },
+  "outputs": {
+    "processed_text_files": [
+      "Additional Reading - Dynamic Modeling and Control of Hybrid Electric Vehicle Powertrain Systems.pdf.txt",
+      "Additional Reading - Energy-Optimal Control of Plug-in Hybrid Electric Vehicles for Real-World Driving Cycles.pdf.txt",
+      "Additional Reading - Hybrid and Electric Vehicles.pdf.txt",
+      "Lecture 1 - Introduction to HEV Powertrains.pdf.txt",
+      "Lecture 1 Hand-out.pdf.txt",
+      "Lecture 2 Hand-out.pdf.txt",
+      "Lecture 3 Hand-out.pdf.txt",
+      "Lecture Notes - Part 2 Fallah - HEV Powertrain characteristics-Engine.pdf.txt",
+      "Lecture Notes - Part 3 Fallah - HEV Powertrain Characteristics-Electric Motors.pdf.txt",
+      "Lecture Notes - Part 4 Fallah - HEV Powertrain Characteristics-Battery Performance Characteristics.pdf.txt",
+      "Tutorial 1 - Solutions.pdf.txt",
+      "Tutorial 1.pdf.txt",
+      "Tutorial 2 - Solutions.pdf.txt",
+      "Tutorial 2.pdf.txt",
+      "Tutorial 3 - Solutions.pdf.txt",
+      "Tutorial 3.pdf.txt"
+    ],
+    "prompt_files": [
+      "module_name.txt",
+      "rag_prompt.txt",
+      "system_prompt.txt"
+    ],
+    "search_database_path": "/Users/mf0016/Desktop/Teaching App_automated pipeline/module_workspaces/modern-vehicle-systems-design/chroma_db"
+  },
+  "file_hashes_before": {},
+  "file_hashes_after": {
+    "Additional Reading - Hybrid and Electric Vehicles.pdf": "17030261a5e6e0d2bad62359a2dc651a6661de7d8c66369d59d60596eb7407af",
+    "Lecture Notes - Part 4 Fallah - HEV Powertrain Characteristics-Battery Performance Characteristics.pdf": "1ba298107af7b65dc7408c7086d4ce546428907aab779670c3e38246a1a46616",
+    "Lecture 3 Hand-out.pdf": "9fcc30fc480bc4b94770e06557051f8635ac03fbe04ffa65aa881f760d80a857",
+    "Tutorial 1 - Solutions.pdf": "800249f575c47462f8e02e4f9556597d1f7ef27b2aa9eac35c0139c36402631b",
+    "Lecture 2 Hand-out.pdf": "031276ae6cf568c37c33c390c1df0fe49e2e9748924db9e9438cb453ebb9ee40",
+    "Additional Reading - Energy-Optimal Control of Plug-in Hybrid Electric Vehicles for Real-World Driving Cycles.pdf": "517e29556b75008ef1e19806deac21347a95cb296a957632150a5189eff7f8b6",
+    "Lecture Notes - Part 3 Fallah - HEV Powertrain Characteristics-Electric Motors.pdf": "2965b6af275cdc4983d1bb8852a781cb0c5b089b586ffb027d32b6673c979c5d",
+    "Additional Reading - Dynamic Modeling and Control of Hybrid Electric Vehicle Powertrain Systems.pdf": "5203ab84c895102b74358e4ae67033c8b599861a1cc5d64e4ca3525fd6e442d2",
+    "Tutorial 3 - Solutions.pdf": "19b8e81cd955f04ef86b0f2095370d6de8d3b019b4c99d97816421676e71a436",
+    "Tutorial 1.pdf": "0bfe7205a2f92b938ffc05e4bd07795442d240e9a4af2512985ca9d58bafc49b",
+    "Lecture Notes - Part 2 Fallah - HEV Powertrain characteristics-Engine.pdf": "9c6050fd135c8c065f60c828ef6b5dee652d4b64a78a93d2cdb8bf37493783db",
+    "Tutorial 2.pdf": "5e8d4b2016ef6dbc1ca42ac20a1502f925d244e4c27d09a2f17a610f39ebe0fc",
+    "Tutorial 3.pdf": "fe508da3d45b7cc894b618c2de5b9e23246b1f625b2bdeaed610d4f6d3f99c81",
+    "Lecture 1 Hand-out.pdf": "b010b3eaed2f2025dc0668dab5517e775e4028e423dd22aff5d6712a1a563491",
+    "Lecture 1 - Introduction to HEV Powertrains.pdf": "d66e545c59fc80783b860cf676e786307c8673c218def21dc1020b3acd582091",
+    "Tutorial 2 - Solutions.pdf": "caaf496fa6f0a1038006af111ed74e374fb4ebaaa814f403539a85e956e01afa"
+  },
+  "overall_status": "success",
+  "error": null
+}

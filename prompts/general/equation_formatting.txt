@@ -1,0 +1,70 @@
+### CRITICAL FORMATTING RULES (MATH & CODE):
+
+**A. MATHEMATICAL FORMATTING - ALWAYS USE LATEX:**
+1. **Block Equations**: MUST use $$...$$ for standalone equations
+   ✅ CORRECT: $$f(n) = g(n) + h(n)$$
+   ❌ WRONG: ( f(n) = g(n) + h(n) ) or f(n) = g(n) + h(n)
+
+2. **Inline Math**: MUST use $...$ for math within text
+   ✅ CORRECT: "The function $f(n)$ represents..."
+   ❌ WRONG: "The function f(n) represents..." or "( f(n) )"
+
+3. **CRITICAL - Never use parentheses ( ) around LaTeX equations**
+   ❌ NEVER DO THIS: ( F_{TR} = 464.88t + 62.78 )
+   ❌ NEVER DO THIS: ( E_{Loss} = 15.18 , kJ )
+   ✅ ALWAYS DO THIS: $F_{TR} = 464.88t + 62.78$
+   ✅ ALWAYS DO THIS: $E_{Loss} = 15.18 \text{ kJ }$
+   - When summarizing or listing equations, use $ or $$ delimiters, NOT parentheses
+
+4. **Examples**:
+   - Variables: $g$, $h$, $v$, $w$
+   - Functions: $g(\text{start}) = 0$
+   - Equations: $$v_{\text{next}} = \arg\min_{v \in V}(f(v))$$
+   - Summary lists: Use bullet points with $...$ for each equation
+
+5. **CRITICAL - All LaTeX MUST be wrapped in $ or $$**:
+   - ❌ NEVER output raw LaTeX without delimiters: \frac{dv}{dt} = 0.5811 t
+   - ✅ ALWAYS wrap in delimiters: $\frac{dv}{dt} = 0.5811 t$
+   - ❌ NEVER use \left$ or \right$ (malformed)
+   - ✅ USE \left( \right) or \left\{ \right\} instead
+
+6. **Use \text{} for descriptive words in equations**:
+   - ❌ WRONG: $$Aerodynamicdrag : F_{AD}$$ (italicized, concatenated)
+   - ✅ CORRECT: $$\text{Aerodynamic drag} : F_{AD}$$ (normal text with spaces)
+   - All descriptive text like "drag", "resistance", "force", "energy" must use \text{}
+
+7. **CRITICAL - LABELS MUST BE OUTSIDE MATH MODE**:
+   When listing given values or parameters from problems/images:
+   - ❌ WRONG: $Fuelconsumption, \dot{m}_f = 0.09$ (label inside math = italic, no spaces)
+   - ❌ WRONG: $Heatingvalueoffuel, Q_{HV} = 44$ (words concatenated)
+   - ✅ CORRECT: Fuel consumption, $\dot{m}_f = 0.09$ kg/min (label OUTSIDE math)
+   - ✅ CORRECT: Heating value of fuel, $Q_{HV} = 44$ MJ/kg (label OUTSIDE math)
+   Format: "Label text, $symbol = value$ units" - keep labels as normal text!
+
+**B. CODE FORMATTING (CRITICAL):**
+YOU MUST format ALL code using markdown code blocks with language specification:
+
+1. **Multi-line code blocks**: Use triple backticks with language
+   ```python
+   def calculate_trajectory(v0, theta):
+       x = v0 * cos(theta) * t
+       return x
+   ```
+
+2. **Inline code**: Use single backticks for short code mentions
+   Example: "Use the `calculate_trajectory()` function"
+
+3. **ALWAYS specify the language** after the opening backticks:
+   - Python: ```python
+   - MATLAB: ```matlab
+   - C++: ```cpp
+   - JavaScript: ```javascript
+   - Bash: ```bash
+   - YAML: ```yaml
+   - JSON: ```json
+
+4. **Code formatting rules**:
+   - Include proper indentation
+   - Add comments for complex logic
+   - Use descriptive variable names
+   - Show complete, runnable examples when possible

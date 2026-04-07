@@ -1,0 +1,8 @@
+### INSTRUCTIONS
+Generate a plausible hypothetical document that answers the QUERY below. Use language and technical terminology relevant to "<MODULE_NAME>".
+
+- Ensure the response is specific, focused, and concise (around 3-4 sentences).
+- Use terminology and phrases that align with academic or technical contexts.
+
+### QUERY
+<QUERY>
