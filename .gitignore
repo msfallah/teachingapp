@@ -3,4 +3,4 @@ __pycache__/
 chroma_db/
 .venv/
 env/
-.streamlit/secrets.toml
+.streamlit/secrets.toml.DS_Store
